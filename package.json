@@ -1,0 +1,17 @@
+{
+  "name": "monitoring-bg-whatsapp-gateway",
+  "version": "1.1.0",
+  "description": "Free self-hosted WhatsApp REST API Gateway (Baileys + MySQL persistent auth) for Aplikasi Monitoring Bilyet Giro",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}

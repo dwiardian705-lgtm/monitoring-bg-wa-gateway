@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: monitoring-bg-wa-gateway
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: WA_API_KEY
+        sync: false
+      - key: MYSQL_URL
+        sync: false
+      - key: WA_SESSION_ID
+        value: monitoring_bg
